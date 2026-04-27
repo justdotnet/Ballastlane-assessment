@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BallastLaneAssignment.Application/BallastLaneAssignment.Application.csproj" />
+  <Project Path="BallastLaneAssignment.Domain/BallastLaneAssignment.Domain.csproj" />
+  <Project Path="BallastLaneAssignment.Infrastructure/BallastLaneAssignment.Infrastructure.csproj" />
+  <Project Path="BallastLaneAssignment.Tests/BallastLaneAssignment.Tests.csproj" />
+  <Project Path="BallastLaneAssignment/BallastLaneAssignment.csproj" />
+</Solution>
